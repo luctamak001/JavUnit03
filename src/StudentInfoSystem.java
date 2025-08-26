@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class StudentInfoSystem {
 
-    public static void main(String[] args){
+    public static void main(String[] args) {
 
         Scanner input = new Scanner(System.in);
 
@@ -13,11 +13,12 @@ public class StudentInfoSystem {
         System.out.print("Enter student's age: ");
         int age = input.nextInt();
         System.out.print("Enter your gpa: ");
-        double gpa = input.nextInt();
+        double gpa = input.nextDouble();
         System.out.print("Enter your credits: ");
         int credits = input.nextInt();
 
         // TODO: you do the rest.
+        System.out.print("Is a resident");
         boolean resident = input.nextBoolean();
         boolean financialAid = input.nextBoolean();
         // gpa is a double, credits is an int, resident is a boolean, so is financial aid
@@ -39,7 +40,7 @@ public class StudentInfoSystem {
         // TODO: similar for aid.
         if (financialAid) {
             System.out.println("Financial Aid: Yes");
-        }  else {
+        } else {
             System.out.println("Financial Aid: No");
         }
 
@@ -50,9 +51,9 @@ public class StudentInfoSystem {
             standing = 4;
         } else if (gpa >= 2.0) {
             standing = 3;
-        }else if (gpa >= 1.5) {
+        } else if (gpa >= 1.5) {
             standing = 2;
-        }else {
+        } else {
             standing = 1;
         }
 
@@ -63,7 +64,7 @@ public class StudentInfoSystem {
         } // TODO: do 2 and 1. use else for 1
         if (standing == 2) {
             System.out.println("Academic Standing: Academic Warning");
-        }  else if (standing == 1) {
+        } else if (standing == 1) {
             System.out.println("Academic Standing: Academic Probation");
         }
 
@@ -72,10 +73,9 @@ public class StudentInfoSystem {
             grade = 12;
         } else if (credits >= 60) {
             grade = 11;
-        }// TODO: this for 10 and 9.  use else for 9.
-        if (credits >= 30) {
+        } else if (credits >= 30) {
             grade = 10;
-        }  else  {
+        } else {
             grade = 9;
         }
 
@@ -83,19 +83,18 @@ public class StudentInfoSystem {
             System.out.println("Class Level: Senior");
         } else if (grade == 11) {
             System.out.println("Class Level: Junior");
-        }// TODO: this for 10 and 9.  use else for 9.
-        if (grade == 10) {
+        } else if (grade == 10) {
             System.out.println("Class Level: Sophomore");
-        }  else if (grade == 9) {
+        } else {
             System.out.println("Class Level: Freshman");
         }
 
         System.out.println();
 
         System.out.println("=== ELIGIBILITY STATUS ===");
-        if (standing == 4 && grade >= 11 && credits >= 60) {
+        if (standing == 4 && grade >= 11 && credits >= 60)
             System.out.println("Honor Society: Eligible");
-        } else {
+        else {
             System.out.println("Honor Society: Not Eligible");
         }
 
@@ -104,13 +103,12 @@ public class StudentInfoSystem {
         } else {
             System.out.println("Graduation: Not Eligible (needs 120 more credits)");
         }
-        if (gpa >= 3.0 && resident && financialAid); {
+        if (gpa >= 3.0 && resident && financialAid) {
             System.out.println("Resident Aid: Yes");
         } else {
             System.out.println("Resident Aid: No");
         }
 
-        // TODO: you do the financial renewal.  :)
 
 
     }
